@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TaleNight History</title>
+    <link>https://www.youtube.com/@talenighthistory</link>
+    <language>en</language>
+    <description>History's greatest stories, told the way they deserve — one collapse, betrayal, and forgotten empire at a time. TaleNight History turns real events into cinematic narrated documentaries: the fall of civilizations, the gambles of kings, the nights the world changed forever. Every episode is grounded in published history and written for the ear. New episodes weekly.</description>
+    <itunes:author>TaleNight History</itunes:author>
+    <itunes:owner>
+      <itunes:name>TaleNight History</itunes:name>
+      <itunes:email>meteaksoy531@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://meteaksoyy.github.io/talenight-feed/cover.png"/>
+    <itunes:category text="History"/>
+    <itunes:explicit>false</itunes:explicit>
+    <atom:link href="https://meteaksoyy.github.io/talenight-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Bronze Age Collapse: How Civilization Ended in a Single Generation</title>
+      <description>Around 1177 BC, the richest and most connected civilizations on Earth collapsed within a single generation — and to this day, no one is completely sure why. This is the story of the Late Bronze Age Collapse: the interconnected empires of Egypt, the Hittites, and Mycenae, the mysterious Sea Peoples, a century-long drought, an earthquake storm, and the systems failure that turned a golden age to ash — and why it still matters today.
+
+Sources:
+Eric H. Cline, "1177 B.C.: The Year Civilization Collapsed" (Princeton University Press)
+World History Encyclopedia — Interview: The Mysterious Bronze Age Collapse with Eric Cline
+HISTORY.com — What Caused the Bronze Age Collapse?
+
+Music: The Lonely Dark Soul by Domikor (YouTube, Creative Commons Attribution license)</description>
+      <enclosure url="https://d2ol7oe51mr4n9.cloudfront.net/user_3GEfg4uc4odmISPQYdslkPsHIxL/ecb127e9-c3f2-4d0e-97a5-7a5fb8f4775b.mp3" length="14236624" type="audio/mp4"/>
+      <guid isPermaLink="false">ecb127e9-c3f2-4d0e-97a5-7a5fb8f4775b</guid>
+      <pubDate>Sat, 11 Jul 2026 08:00:00 GMT</pubDate>
+      <itunes:duration>566</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
