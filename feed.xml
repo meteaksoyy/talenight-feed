@@ -30,5 +30,22 @@ Music: The Lonely Dark Soul by Domikor (YouTube, Creative Commons Attribution li
       <itunes:duration>566</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Hatshepsut: The Pharaoh They Tried to Erase</title>
+      <description>Around 1500 BC, Hatshepsut became one of the most successful pharaohs Egypt ever produced — a woman who took the full crown of a living god and ruled through a golden age of trade and monument-building. Then, more than twenty years after her death, someone tried to erase her from history, chiseling her name out of the stone. This is the story of her rise, her reign, and the long, quiet campaign to make it as though she had never ruled at all — and why the reason for that erasure is still debated by historians today.
+
+Sources:
+National Geographic — Hatshepsut: reign, the expedition to Punt, and the erasure of her name
+World History Encyclopedia — Hatshepsut
+Jun Yi Wong (2025), Antiquity Journal / The Conversation — the "ritual deactivation" reinterpretation
+Live Science / Zahi Hawass et al. — the contested 2007 mummy identification
+
+Music: The Lonely Dark Soul by Domikor (YouTube, Creative Commons Attribution license)</description>
+      <enclosure url="https://d2ol7oe51mr4n9.cloudfront.net/user_3GEfg4uc4odmISPQYdslkPsHIxL/3c253f81-0440-410c-a034-dd4bc59005c1.mp3" length="13973698" type="audio/mp4"/>
+      <guid isPermaLink="false">3c253f81-0440-410c-a034-dd4bc59005c1</guid>
+      <pubDate>Sat, 18 Jul 2026 08:01:52 GMT</pubDate>
+      <itunes:duration>556</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
